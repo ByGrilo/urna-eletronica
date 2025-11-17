@@ -1,0 +1,12 @@
+Agenor (MDB);150
+Fabrício Rosa (PSOL);500
+Jorge Kajuru (PRP);444
+Lúcia Vânia (PSB);405
+Luis César Bueno (PT);135
+Marconi Perillo (PSDB);456
+Professor Alessandro Aquino (PCO);290
+Professora Geli (PT);131
+Professora Magda Borges (PCB);210
+Santana Pires (Patriota);510
+Vanderlan (PP);111
+Wilder Morais (DEM);251
